@@ -1,6 +1,6 @@
 
 Subscription Example
 
-<p align="center"><img src="https://github.com/payment-gateways/paypal-sdk/assets/5879790/9f7a079c-4079-47ff-ad50-fbc4b8d66962" height="500"></p>
+![image](https://github.com/payment-gateways/paypal-sdk/assets/5879790/c90d327b-c6a7-4bdd-b4d1-736b0f6f3d12)
 
 Welcome to the paypal-sdk wiki!
